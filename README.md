@@ -4,8 +4,8 @@
 
 ## Links
 
-- GitHub repository: [AI Student Assistant](https://github.com/YOUR_GITHUB_USERNAME/AI_Student_Assistant)
-- LinkedIn: [Developer profile](https://www.linkedin.com/in/YOUR_LINKEDIN_PROFILE/)
+- GitHub repository: [AI Student Assistant](https://www.github.com/dhialaghmari/AI_Student_Assistant)
+- LinkedIn: [Developer profile](https://www.linkedin.com/in/dhiabenlaghmari/)
 
 Replace the URL placeholders above with the team's actual profile and repository links before publishing.
 
